@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Database Query App</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Database Query Application</h1>
+
+        <!-- Database Connection Form -->
+        <div class="card">
+            <h2>Connect to Database</h2>
+            <form id="dbForm">
+                <label>Database Type:</label>
+                <input type="text" id="db_type" placeholder="e.g., sqlite, postgres" required>
+
+                <label>DB Path / Name:</label>
+                <input type="text" id="db_path" placeholder="Optional for server DB">
+
+                <label>User:</label>
+                <input type="text" id="user" placeholder="Username (if required)">
+
+                <label>Password:</label>
+                <input type="password" id="password" placeholder="Password (if required)">
+
+                <label>Host:</label>
+                <input type="text" id="host" placeholder="Server host">
+
+                <label>Port:</label>
+                <input type="number" id="port" placeholder="Port number">
+
+                <label>Database Name:</label>
+                <input type="text" id="db_name" placeholder="DB name (if server DB)">
+
+                <button type="submit">Connect</button>
+            </form>
+            <p id="dbMessage"></p>
+        </div>
+
+        <!-- Query Execution Form -->
+        <div class="card">
+            <h2>Execute Query</h2>
+            <form id="queryForm">
+                <textarea id="question" placeholder="Enter your SQL query here..." required></textarea>
+                <button type="submit">Run Query</button>
+            </form>
+            <pre id="queryResult"></pre>
+        </div>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
